@@ -1,0 +1,1 @@
+Publica todos los archivos de esta carpeta juntos en un alojamiento estático HTTPS. Abre la URL en Safari y selecciona Compartir > Agregar a pantalla de inicio. Prueba una venta, cierra y abre la app, verifica que se conserva, y prueba sin conexión antes de usarla en la feria. Los datos son locales, sin sincronización. Exporta respaldo cada día. No emite boletas ni procesa pagos.
